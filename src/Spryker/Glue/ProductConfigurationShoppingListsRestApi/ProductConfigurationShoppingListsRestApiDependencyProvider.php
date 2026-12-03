@@ -54,6 +54,8 @@ class ProductConfigurationShoppingListsRestApiDependencyProvider extends Abstrac
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Glue\ProductConfigurationShoppingListsRestApiExtension\Dependency\Plugin\ProductConfigurationPriceMapperPluginInterface>
      */
     protected function getProductConfigurationPriceMapperPlugins(): array
@@ -62,6 +64,8 @@ class ProductConfigurationShoppingListsRestApiDependencyProvider extends Abstrac
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Glue\ProductConfigurationShoppingListsRestApiExtension\Dependency\Plugin\RestProductConfigurationPriceMapperPluginInterface>
      */
     protected function getRestProductConfigurationPriceMapperPlugins(): array
